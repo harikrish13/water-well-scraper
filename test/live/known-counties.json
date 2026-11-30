@@ -1,0 +1,102 @@
+{
+  "tx-twdb-gwdb": {
+    "state": "TX",
+    "county": "Travis",
+    "minWells": 500
+  },
+  "tx-twdb-sdr": {
+    "state": "TX",
+    "county": "Travis",
+    "minWells": 3000
+  },
+  "ok-owrb-wells": {
+    "state": "OK",
+    "county": "Texas",
+    "minWells": 1000
+  },
+  "ok-owrb-gwlevels": {
+    "state": "OK",
+    "county": "Texas",
+    "minWells": 20
+  },
+  "co-dwr-wellpermits": {
+    "state": "CO",
+    "county": "Weld",
+    "minWells": 40000
+  },
+  "co-dwr-waterlevels": {
+    "state": "CO",
+    "county": "Weld",
+    "minWells": 1000
+  },
+  "nc-dwr-gwlevels": {
+    "state": "NC",
+    "county": "Onslow",
+    "minWells": 50
+  },
+  "ks-kgs-wwc5": {
+    "state": "KS",
+    "county": "Finney",
+    "minWells": 2000
+  },
+  "ks-kgs-wizard": {
+    "state": "KS",
+    "county": "Finney",
+    "minWells": 200
+  },
+  "us-usgs-waterdata": {
+    "state": "TX",
+    "county": "Travis",
+    "minWells": 150
+  },
+  "us-wqp": {
+    "state": "TX",
+    "county": "Travis",
+    "minWells": 100
+  },
+  "tx-twdb-arcgis": {
+    "state": "TX",
+    "county": "Travis",
+    "minWells": 500
+  },
+  "tx-twdb-viewer": {
+    "state": "TX",
+    "county": "Travis",
+    "minWells": 500
+  },
+  "co-dwr-wellpermits-browser": {
+    "state": "CO",
+    "county": "Baca",
+    "minWells": 1000
+  },
+  "ks-kgs-wwc5-arcgis": {
+    "state": "KS",
+    "county": "Finney",
+    "minWells": 2000
+  },
+  "ks-kgs-wizard-browser": {
+    "state": "KS",
+    "county": "Finney",
+    "minWells": 200
+  },
+  "ok-owrb-gmap": {
+    "state": "OK",
+    "county": "Texas",
+    "minWells": 20
+  },
+  "ok-owrb-gmap-hub": {
+    "state": "OK",
+    "county": "Texas",
+    "minWells": 20
+  },
+  "ok-owrb-viewer": {
+    "state": "OK",
+    "county": "Texas",
+    "minWells": 1000
+  },
+  "nc-dwr-browser": {
+    "state": "NC",
+    "county": "Onslow",
+    "minWells": 50
+  }
+}

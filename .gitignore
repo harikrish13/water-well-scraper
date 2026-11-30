@@ -1,0 +1,10 @@
+node_modules/
+dist/
+output/
+cache/
+recon/
+.env
+.env.*
+!.env.example
+**/traces/
+*.log

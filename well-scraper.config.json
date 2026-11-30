@@ -1,0 +1,10 @@
+{
+  "outputDir": "./output",
+  "cacheDir": "./cache",
+  "cacheTtlHours": 24,
+  "contactEmail": "",
+  "maxConcurrentAdapters": 3,
+  "includePersonalNames": false,
+  "csv": { "bom": true },
+  "ui": { "port": 4300, "maxConcurrentRuns": 1 }
+}

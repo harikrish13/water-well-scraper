@@ -1,0 +1,48 @@
+{
+  "name": "water-well-scraper",
+  "version": "1.0.0",
+  "description": "Collects public water well data (wells, water levels, water quality) for a US state + county.",
+  "type": "module",
+  "bin": {
+    "well-scraper": "dist/cli/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "cli": "tsx src/cli/index.ts",
+    "ui": "tsx src/cli/index.ts ui",
+    "build:geography": "tsx scripts/build-geography.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --dir test --exclude \"test/live/**\"",
+    "test:live": "cross-env LIVE=1 vitest run test/live",
+    "postinstall": "playwright install chromium"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@fastify/static": "^10.1.10",
+    "@inquirer/prompts": "^8.7.5",
+    "@napi-rs/keyring": "^2.1.2",
+    "bottleneck": "^2.19.5",
+    "cheerio": "^1.2.0",
+    "commander": "^15.0.0",
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "dotenv": "^18.0.9",
+    "fastify": "^5.12.8",
+    "pino": "^10.4.0",
+    "pino-pretty": "^13.2.0",
+    "playwright": "^1.64.1",
+    "yauzl": "^3.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/yauzl": "^3.4.0",
+    "cross-env": "^10.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}
